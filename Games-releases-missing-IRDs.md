@@ -21,7 +21,6 @@
 | Naruto Shippuden: Ultimate Ninja Storm 3      | BLAS50630    | N/A          | N/A         | N/A      | Original | N/A                                      |
 | Naruto Shippuden: Ultimate Ninja Storm Generations | BLKS20355 | N/A          | N/A         | N/A      | Original | N/A                                      |
 | Natural Doctrine                              | BCAS20316    | N/A          | N/A         | N/A      | Original | N/A                                      |
-| Natural Doctrine                              | BLJS10268    | 1.02          | N/A         | N/A      | Original | [Redump](http://redump.org/disc/88555/)  |
 | Need for Speed Shift                          | BLAS50137    | N/A          | N/A         | N/A      | Original | N/A                                      |
 | Need for Speed The Run                        | BLAS50337    | N/A          | N/A         | N/A      | Original | N/A                                      |
 | Need for Speed Undercover                     | BLAS50081    | N/A          | N/A         | N/A      | Original | N/A                                      |
@@ -45,6 +44,9 @@
 | Puppeteer                                     | BCKS10253    | N/A          | N/A         | N/A      | Original | N/A                                      |
 | Railfan                                       | BCAS20007    | N/A          | N/A         | N/A      | Original | N/A                                      |
 | Rage                                          | BLAS50374    | N/A          | N/A         | N/A      | Original | N/A                                      |
+| Ratchet & Clank: All 4 One Demo       | BCED01448    | N/A          | N/A         | N/A      | Original | N/A                                      |
+| Ratchet & Clank: All 4 One Demo       | BCED01452    | N/A          | N/A         | N/A      | Original | N/A                                      |
+| Ratchet & Clank: All 4 One Demo       | BCED01513    | N/A          | N/A         | N/A      | Original | N/A                                      |
 | Ratchet & Clank Future: A Crack in Time       | BCKS10087    | N/A          | N/A         | N/A      | Original | N/A                                      |
 | Ratchet & Clank Future: Tools of Destruction  | BCKS10016    | N/A          | N/A         | N/A      | Original | N/A                                      |
 | Red Dead Redemption                           | BLKS20202    | N/A          | N/A         | N/A      | Original | N/A                                      |
@@ -59,13 +61,8 @@
 | Shin Sangoku Musou: Multi Raid 2: HD Version  | BLJM85003    | N/A          | N/A         | N/A      | Original | [Redump](http://redump.org/disc/74455/) |
 | SingStar                                      | BCES00051    | 1.01         | N/A         | N/A      | Original | [Redump](http://redump.org/disc/103730/)|
 | SingStar Dance                                | BCAS20153    | N/A          | N/A         | N/A      | Original | N/A                                      |
-| SingStar Frozen                               | BCES02112    | N/A          | N/A         | N/A      | Original | [Redump](http://redump.org/disc/78926/) |
-| SingStar Intro                                | BCES00622    | N/A          | N/A         | N/A      | Original | [Redump](http://redump.org/disc/55707/) |
-| SingStar Mallorca Party                       | BCES00519    | 2.00         | N/A         | N/A      | Original | [Redump](http://redump.org/disc/77655/) |
-| SingStar Pop Edition                          | BCES00293    | N/A          | N/A         | N/A      | Original | [Redump](http://redump.org/disc/56372/) |
 | SingStar SuomiBileet                         | BCES02044    | 1.00         | N/A         | N/A      | Original | [Redump](http://redump.org/disc/103826/)|
 | SingStar SuomiHuiput                         | BCES01735    | 1.01         | N/A         | N/A      | Original | [Redump](http://redump.org/disc/102783/)|
-| SingStar The Wiggles                          | BCES00634    | N/A          | N/A         | N/A      | Original | [Redump](http://redump.org/disc/60763/) |
 | SOCOM 4: U.S. Navy SEALs                      | BCAS20121    | N/A          | N/A         | N/A      | Original | N/A                                      |
 | Spider-Man: Edge of Time                      | BCKS10204    | N/A          | N/A         | N/A      | Original | N/A                                      |
 | Spider-Man: Web of Shadows                    | BLKS20086    | N/A          | N/A         | N/A      | Original | N/A                                      |
@@ -90,7 +87,6 @@
 | Warhammer 40,000: Space Marine                | BLAS50372    | N/A          | N/A         | N/A      | Original | N/A                                      |
 | Warriors: Legends of Troy                     | BLKS20271    | N/A          | N/A         | N/A      | Original | N/A                                      |
 | Watch Dogs                                    | BLAS50658    | N/A          | N/A         | N/A      | Original | N/A                                      |
-| WipEout HD Fury                               | BCAS20100    | N/A          | N/A         | N/A      | Original | N/A                                      |
 | Wonderbook: Book of Spells                    | BCAS20265    | N/A          | N/A         | N/A      | Original | N/A                                      |
 | XBlaze Code: Embryo                           | BCAS20284    | N/A          | N/A         | N/A      | Original | N/A                                      |
 | Yakuza 0                                      | BLAS50796    | N/A          | N/A         | N/A      | Original | N/A                                      |
