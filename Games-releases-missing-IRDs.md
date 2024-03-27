@@ -4,7 +4,9 @@
 | Ace Combat: Assault Horizon                   | BLAS50375    | N/A          | N/A         | N/A      | Original| N/A                                      |
 | Akiba's Trip: Undead & Undressed              | BCAS20310    | N/A          | N/A         | N/A      | N/A| N/A                                      |
 | Atelier Ayesha                                | BLAS50502    | 1.00         | N/A         | N/A      | Original | [Redump](http://redump.org/disc/26239/) |
-| Bolt                                          | BLES00417    | N/A          | N/A         | N/A      | N/A| N/A                                      |
+| Batman: Arkham Asylum                         | BLAS50135    | N/A          | N/A         | N/A      | N/A| N/A
+| Battlefield: Hardline                         | BLAS50725    | N/A          | N/A         | N/A      | N/A| N/A                                 |
+| Bolt                                          | BLES00417    | N/A          | N/A         | N/A      | N/A| N/A    
 | Buzz! The Ultimate Music Quiz                 | BCES00831    | 1.01         | N/A         | N/A      | Original | [Redump](http://redump.org/disc/76598/) |
 | Call of Duty 4: Modern Warfare                | BLKS20048    | 1.02         | N/A         | N/A      | Original | [Redump](http://redump.org/disc/75481/) |
 | Disney/Pixar Brave                            | BLES01633    | 1.00         | N/A         | 4.11      | Original | [Redump](http://redump.org/disc/112299/)|
