@@ -77,7 +77,6 @@
 | Steins;Gate                                   | BLAS50532    | N/A          | N/A         | N/A      | N/A| N/A                                      |
 | Saint Seiya Sanctuary Battle                  | BLJS10134    | N/A          | N/A         | N/A      | N/A| N/A                                      |
 | Sword Art Online: Lost Song                   | BLAS50790    | N/A          | N/A         | N/A      | N/A| N/A                                      |
-| Syberia Collection                            | BLUS31429    | 1.00         | N/A         | N/A      | Original | [Redump](http://redump.org/disc/78671/) |
 | The Cursed Crusade                            | BLKS20320    | N/A          | N/A         | N/A      | N/A| N/A                                      |
 | The Evil Within                               | BCAS20333    | 1.00         | N/A         | 4.65     | Original | [Redump](http://redump.org/disc/33317/) |
 | The Guided Fate Paradox                       | BCAS20266    | N/A          | N/A         | N/A      | N/A| N/A                                      |
