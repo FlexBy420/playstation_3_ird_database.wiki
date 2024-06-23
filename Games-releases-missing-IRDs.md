@@ -1,7 +1,6 @@
 ## Keep in mind this list is incomplete.
 | Title                                         | Product Code | Game Version | App Version | Firmware | Edition  | Redump Page                              |
 |-----------------------------------------------|--------------|--------------|-------------|----------|----------|------------------------------------------|
-| Ace Combat: Assault Horizon                   | BLAS50375    | N/A          | N/A         | N/A      | Original| N/A                                      |
 | Akiba's Trip: Undead & Undressed              | BCAS20310    | N/A          | N/A         | N/A      | N/A| N/A                                      |
 | Atelier Ayesha                                | BLAS50502    | 1.00         | N/A         | N/A      | Original | [Redump](http://redump.org/disc/26239/) |
 | Batman: Arkham Asylum                         | BLAS50135    | N/A          | N/A         | N/A      | N/A| N/A
@@ -13,7 +12,6 @@
 | Drag-on Dragoon 3                             | BCAS20311    | 1.00         | N/A         | 4.53     | Original | [Redump](http://redump.org/disc/33315/) |
 | G-Force                                       | BLES00574    | N/A          | N/A         | N/A      | N/A| N/A                                      |
 | Gran Turismo 6                                | BCAS25018    | N/A          | N/A         | N/A      | N/A| N/A                                      |
-| Gundam Breaker                                | BLAS50770    | N/A          | N/A         | N/A      | N/A| N/A                                      |
 | inFamous 2                                    | BCAS20181    | 1.00         | N/A         | 3.60     | Original | [Redump](http://redump.org/disc/34109/) |
 | Jin Samguk Mussang: Multi Raid Special       | BLKS20163    | 1.01         | N/A         | N/A      | Original | [Redump](http://redump.org/disc/74306/) |
 | LittleBigPlanet 2                             | BCAS20113    | N/A          | N/A         | N/A      | Original | [Redump](http://redump.org/disc/92424/) |
