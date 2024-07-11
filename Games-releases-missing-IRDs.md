@@ -67,6 +67,7 @@
 | SingStar Dance                                | BCAS20153    | N/A          | N/A         | N/A      | N/A| N/A                                      |
 | SingStar SuomiBileet                         | BCES02044    | 1.00         | N/A         | N/A      | Original | [Redump](http://redump.org/disc/103826/)|
 | SingStar SuomiHuiput                         | BCES01735    | 1.01         | N/A         | N/A      | Original | [Redump](http://redump.org/disc/102783/)|
+| SingStar Svenska Stjärnor                         | BCES-0343    | 1.00         | N/A         | 2.60      | Original | [Redump](http://redump.org/disc/116345/)|
 | SOCOM 4: U.S. Navy SEALs                      | BCAS20121    | N/A          | N/A         | N/A      | N/A| N/A                                      |
 | Spider-Man: Edge of Time                      | BCKS10204    | N/A          | N/A         | N/A      | N/A| N/A                                      |
 | Spider-Man: Web of Shadows                    | BLKS20086    | N/A          | N/A         | N/A      | N/A| N/A                                      |
