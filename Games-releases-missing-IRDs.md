@@ -70,8 +70,7 @@
 | SingStar Svenska Stjärnor                         | BCES-0343    | 1.00         | N/A         | 2.60      | Original | [Redump](http://redump.org/disc/116345/)|
 | SOCOM 4: U.S. Navy SEALs                      | BCAS20121    | N/A          | N/A         | N/A      | N/A| N/A                                      |
 | Spider-Man: Edge of Time                      | BCKS10204    | N/A          | N/A         | N/A      | N/A| N/A                                      |
-| Spider-Man: Web of Shadows                    | BLKS20086    | N/A          | N/A         | N/A      | N/A| N/A                                      |
-| Sports Champions / Medieval Moves: Deadmund's Quest Combo Disc | BCUS90490 | N/A | N/A | N/A | Original | [Redump](http://redump.org/disc/104919/) |
+| Spider-Man: Web of Shadows                    | BLKS20086    | N/A          | N/A         | N/A      | N/A| N/A                                      
 | Start the Party!                              | BCAS20135    | 1.00         | N/A         | N/A      | Original | [Redump](http://redump.org/disc/108110/)|
 | Steins;Gate                                   | BLAS50532    | N/A          | N/A         | N/A      | N/A| N/A                                      |
 | Saint Seiya Sanctuary Battle                  | BLJS10134    | N/A          | N/A         | N/A      | N/A| N/A                                      |
